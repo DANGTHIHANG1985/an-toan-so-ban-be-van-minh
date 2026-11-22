@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Website giáo dục an toàn không gian mạng và phòng chống bắt nạt trực tuyến dành cho học sinh THCS.">
+<title>An toàn số – Bạn bè văn minh</title>
+<style>
+:root{--navy:#15345b;--blue:#2563a6;--sky:#eaf4ff;--teal:#0f766e;--mint:#e7f7f3;--gold:#f5b942;--ink:#203047;--muted:#64748b;--paper:#f6f9fd;--white:#fff;--line:#dce6f1;--rose:#fff0f0;--shadow:0 12px 32px rgba(21,52,91,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+header{background:linear-gradient(120deg,#15345b,#2563a6 65%,#0f766e);color:white;padding:18px 5%;position:sticky;top:0;z-index:10;box-shadow:0 4px 18px #102b4a33}
+.nav{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;font-size:1.05rem;letter-spacing:.2px}.brand span{display:block;font-weight:400;font-size:.78rem;opacity:.85}
+nav{display:flex;gap:6px;flex-wrap:wrap}nav a{color:white;text-decoration:none;padding:8px 11px;border-radius:9px;font-size:.9rem}nav a:hover,nav a:focus{background:#ffffff26}
+main{max-width:1180px;margin:auto;padding:28px 22px 60px}.hero{background:linear-gradient(135deg,#e8f3ff,#e9faf5);border:1px solid #d8e9f6;border-radius:24px;padding:46px 5%;display:grid;grid-template-columns:1.4fr .8fr;gap:25px;align-items:center;overflow:hidden}
+.eyebrow{color:var(--teal);font-weight:800;text-transform:uppercase;letter-spacing:1.3px;font-size:.78rem}.hero h1{font-size:clamp(2rem,4vw,3.4rem);line-height:1.12;color:var(--navy);margin:10px 0 14px}.hero p{font-size:1.08rem;max-width:680px;color:#40566e}.hero-art{font-size:7rem;text-align:center;filter:drop-shadow(0 12px 12px #15345b22)}.btn{border:0;border-radius:12px;padding:11px 17px;font-weight:700;cursor:pointer;background:var(--blue);color:white;font-size:.95rem;display:inline-block;text-decoration:none}.btn:hover{filter:brightness(.94);transform:translateY(-1px)}.btn.secondary{background:white;color:var(--navy);border:1px solid var(--line)}.btn.teal{background:var(--teal)}.btn.small{padding:8px 12px;font-size:.88rem}
+section{scroll-margin-top:100px;margin-top:42px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:18px}.section-head h2{color:var(--navy);font-size:1.8rem;margin:0}.section-head p{color:var(--muted);margin:4px 0 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:21px;box-shadow:var(--shadow)}.card h3{margin:8px 0;color:var(--navy);font-size:1.12rem}.card p{margin:7px 0;color:#506176}.emoji{font-size:2rem}.tag{display:inline-block;background:var(--sky);color:var(--blue);font-size:.78rem;font-weight:700;padding:4px 9px;border-radius:20px}
+.callout{background:var(--mint);border-left:5px solid var(--teal);padding:16px 18px;border-radius:12px;margin:18px 0}.warning{background:#fff8e8;border-left-color:var(--gold)}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}.list-clean{padding-left:20px;margin:10px 0}.list-clean li{margin:7px 0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.tab{border:1px solid var(--line);background:white;border-radius:999px;padding:9px 14px;cursor:pointer;color:var(--navy);font-weight:700}.tab.active{background:var(--navy);color:white}.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}.panel h3{color:var(--navy);margin-top:0}.answer{background:var(--mint);border-radius:12px;padding:15px;margin-top:14px;display:none}.answer.show{display:block}.choice-list{display:grid;gap:9px;margin:14px 0}.choice{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:white;text-align:left;cursor:pointer;color:var(--ink);font:inherit}.choice:hover{border-color:var(--blue);background:var(--sky)}.choice.correct{border-color:#0f766e;background:#e7f7f3}.choice.wrong{border-color:#d97706;background:#fff8e8}
+.progress{height:10px;background:#e8eef5;border-radius:20px;overflow:hidden;margin:12px 0}.progress span{display:block;height:100%;width:0;background:var(--teal);transition:width .3s}.score{font-weight:800;color:var(--teal)}.footer{background:var(--navy);color:white;padding:28px 5%;text-align:center}.footer p{margin:5px}.muted{color:var(--muted);font-size:.9rem}.small-note{font-size:.85rem;color:var(--muted)}
+input[type=text]{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit;margin:8px 0}.scenario{border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0;background:#fbfdff}
+@media(max-width:800px){.nav{align-items:flex-start;flex-direction:column}nav{gap:2px}.hero{grid-template-columns:1fr;padding:30px 7%}.hero-art{font-size:4.5rem}.grid{grid-template-columns:1fr 1fr}.two-col{grid-template-columns:1fr}}
+@media(max-width:540px){main{padding:18px 14px 45px}.grid{grid-template-columns:1fr}.section-head{display:block}.section-head h2{font-size:1.5rem}nav a{font-size:.82rem;padding:6px 8px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="nav">
+  <div class="brand">🛡️ AN TOÀN SỐ – BẠN BÈ VĂN MINH<span>Bảo vệ mình – Tôn trọng bạn – Kết nối an toàn</span></div>
+  <nav aria-label="Điều hướng chính">
+   <a href="#trang-chu">Trang chủ</a><a href="#kien-thuc">Kiến thức</a><a href="#tu-van">Tư vấn</a><a href="#tinh-huong">Tình huống</a><a href="#tro-choi">Trò chơi</a><a href="#tro-giup">Trợ giúp</a>
+  </nav>
+ </div>
+</header>
+<main>
+<section class="hero" id="trang-chu">
+ <div><div class="eyebrow">Cùng học cách trở thành công dân số văn minh</div>
+  <h1>An toàn khi online,<br>tôn trọng khi kết nối!</h1>
+  <p>Mỗi hành động trên mạng đều có thể tạo nên điều tích cực. Hãy trang bị kiến thức để bảo vệ thông tin cá nhân, nhận diện bắt nạt trực tuyến và biết tìm kiếm sự hỗ trợ khi cần.</p>
+  <a class="btn" href="#kien-thuc">Khám phá ngay</a> <a class="btn secondary" href="#tro-choi">Thử sức với câu hỏi</a>
+ </div><div class="hero-art" aria-hidden="true">🛡️💻🤝</div>
+</section>
+
+<section id="kien-thuc">
+ <div class="section-head"><div><div class="eyebrow">Trang bị cho bản thân</div><h2>Kiến thức an toàn số</h2><p>Những nguyên tắc nhỏ giúp em sử dụng internet an toàn và có trách nhiệm.</p></div></div>
+ <div class="grid">
+  <article class="card"><div class="emoji">🔐</div><span class="tag">Bảo vệ tài khoản</span><h3>Mật khẩu là chìa khóa riêng</h3><p>Dùng mật khẩu khó đoán, không dùng chung một mật khẩu cho nhiều tài khoản và không chia sẻ mật khẩu hoặc mã xác thực cho người khác.</p></article>
+  <article class="card"><div class="emoji">👤</div><span class="tag">Quyền riêng tư</span><h3>Cẩn trọng khi chia sẻ</h3><p>Không công khai địa chỉ nhà, số điện thoại, lịch trình, mật khẩu, mã xác thực hoặc hình ảnh riêng tư. Tôn trọng thông tin của người khác.</p></article>
+  <article class="card"><div class="emoji">🔎</div><span class="tag">Kiểm chứng thông tin</span><h3>Chậm lại trước khi nhấn</h3><p>Kiểm tra người gửi và nguồn thông tin. Không vội mở đường dẫn lạ, tải tệp không rõ nguồn gốc hoặc nhập dữ liệu tài khoản vào trang đáng ngờ.</p></article>
+  <article class="card"><div class="emoji">💬</div><span class="tag">Giao tiếp văn minh</span><h3>Nghĩ trước khi bình luận</h3><p>Dùng lời lẽ lịch sự, tôn trọng khác biệt. Không chế giễu, xúc phạm, đe dọa hoặc chia sẻ nội dung làm tổn thương người khác.</p></article>
+  <article class="card"><div class="emoji">🚩</div><span class="tag">Nhận diện bắt nạt</span><h3>Nhận ra dấu hiệu bất thường</h3><p>Chú ý hành vi xúc phạm, cô lập, giả mạo tài khoản, đe dọa hoặc phát tán hình ảnh và thông tin riêng tư nhằm làm người khác tổn thương.</p></article>
+  <article class="card"><div class="emoji">🤝</div><span class="tag">Tìm kiếm hỗ trợ</span><h3>Đừng tự giải quyết một mình</h3><p>Khi gặp tình huống không an toàn, hãy trao đổi với cha mẹ, giáo viên chủ nhiệm, Tổng phụ trách Đội hoặc người lớn đáng tin cậy.</p></article>
+ </div>
+ <div class="callout warning"><strong>Ghi nhớ:</strong> Không phải mọi bất đồng trên mạng đều là bắt nạt. Tuy nhiên, dù được gọi là “đùa”, hành vi cần dừng lại nếu khiến người khác sợ hãi, xấu hổ hoặc bị tổn thương.</div>
+</section>
+
+<section id="tu-van">
+ <div class="section-head"><div><div class="eyebrow">Chọn tình huống – nhận hướng dẫn</div><h2>Góc tư vấn an toàn số</h2><p>Chọn nội dung gần với điều em đang băn khoăn để xem gợi ý xử lý.</p></div></div>
+ <div class="panel">
+  <h3>Em cần hỗ trợ về vấn đề nào?</h3>
+  <div class="tabs" id="adviceTabs">
+   <button class="tab active" data-key="xucpham">Bị xúc phạm</button><button class="tab" data-key="hinhanh">Ảnh riêng tư</button><button class="tab" data-key="chungkien">Chứng kiến bắt nạt</button><button class="tab" data-key="taikhoan">Tài khoản lạ</button><button class="tab" data-key="lo-lang">Cảm thấy lo lắng</button>
+  </div>
+  <div id="adviceText" class="callout" aria-live="polite">Em không đáng bị xúc phạm. Hãy bình tĩnh, không đáp trả bằng lời công kích và không chuyển tiếp nội dung. Trao đổi với người lớn đáng tin cậy; nhờ giáo viên hỗ trợ nếu sự việc liên quan đến trường lớp.</div>
+  <p class="small-note">Đây là hướng dẫn giáo dục ban đầu, không thay thế sự hỗ trợ trực tiếp từ người lớn hoặc chuyên gia.</p>
+ </div>
+</section>
+
+<section id="tinh-huong">
+ <div class="section-head"><div><div class="eyebrow">Luyện tập cách lựa chọn</div><h2>Em sẽ xử lý thế nào?</h2><p>Đọc từng tình huống và chọn cách ứng xử phù hợp nhất.</p></div></div>
+ <div class="panel">
+  <div class="scenario"><strong>Tình huống 1.</strong> Trong nhóm trò chuyện của lớp, một bạn bị chế giễu vì ngoại hình. Em nên làm gì?
+   <div class="choice-list" data-question="1">
+    <button class="choice" data-correct="false">A. Thả biểu tượng cười để hòa vào nhóm.</button>
+    <button class="choice" data-correct="true">B. Không hùa theo, không chia sẻ lại; động viên bạn và báo giáo viên nếu việc này tiếp diễn.</button>
+    <button class="choice" data-correct="false">C. Chụp lại rồi gửi sang nhóm khác.</button>
+   </div><div class="answer" id="feedback1" aria-live="polite"></div>
+  </div>
+  <div class="scenario"><strong>Tình huống 2.</strong> Một tài khoản lạ gửi đường dẫn và nói em sẽ nhận được quà nếu đăng nhập. Em nên làm gì?
+   <div class="choice-list" data-question="2">
+    <button class="choice" data-correct="false">A. Nhấn vào ngay để nhận quà.</button>
+    <button class="choice" data-correct="true">B. Không nhấn, không nhập thông tin; hỏi người lớn và kiểm tra nguồn gửi.</button>
+    <button class="choice" data-correct="false">C. Gửi đường dẫn cho bạn bè cùng thử.</button>
+   </div><div class="answer" id="feedback2" aria-live="polite"></div>
+  </div>
+  <div class="scenario"><strong>Tình huống 3.</strong> Em nhận được bình luận đe dọa qua mạng. Cách làm phù hợp là gì?
+   <div class="choice-list" data-question="3">
+    <button class="choice" data-correct="false">A. Tranh cãi và đe dọa lại.</button>
+    <button class="choice" data-correct="false">B. Đăng công khai thông tin cá nhân của người đó.</button>
+    <button class="choice" data-correct="true">C. Không tranh cãi; lưu thông tin cần thiết, tìm người lớn hỗ trợ và báo cáo tài khoản khi phù hợp.</button>
+   </div><div class="answer" id="feedback3" aria-live="polite"></div>
+  </div>
+ </div>
+</section>
+
+<section id="tro-choi">
+ <div class="section-head"><div><div class="eyebrow">Thử thách kiến thức</div><h2>Hành trình an toàn số</h2><p>Trả lời câu hỏi để củng cố kỹ năng bảo vệ mình và tôn trọng bạn bè.</p></div></div>
+ <div class="panel">
+  <div class="row" style="display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap"><strong id="gameCount">Câu hỏi 1/5</strong><span class="score" id="gameScore">Điểm: 0</span></div>
+  <div class="progress"><span id="gameProgress"></span></div>
+  <h3 id="gameQuestion">Có nên chia sẻ mật khẩu cho bạn thân không?</h3>
+  <div class="choice-list" id="gameChoices">
+   <button class="choice" data-answer="0">A. Có, vì là bạn thân.</button><button class="choice" data-answer="1">B. Không, mật khẩu cần được giữ bí mật.</button>
+  </div>
+  <div class="answer" id="gameFeedback" aria-live="polite"></div>
+  <button class="btn" id="nextQuestion" style="display:none;margin-top:12px">Câu tiếp theo</button>
+  <button class="btn secondary" id="restartGame" style="display:none;margin-top:12px">Chơi lại</button>
+ </div>
+</section>
+
+<section id="tro-giup">
+ <div class="section-head"><div><div class="eyebrow">Em không đơn độc</div><h2>Góc trợ giúp</h2><p>Khi bản thân hoặc bạn bè gặp tình huống không an toàn, hãy tìm sự hỗ trợ phù hợp.</p></div></div>
+ <div class="two-col">
+  <div class="card"><div class="emoji">🧭</div><h3>Các bước nên thực hiện</h3><ol class="list-clean"><li>Bình tĩnh, không đáp trả bằng lời xúc phạm hoặc hành vi trả đũa.</li><li>Không bình luận hùa theo, không chia sẻ lại nội dung gây tổn thương.</li><li>Giữ lại thông tin cần thiết về sự việc theo hướng dẫn của người lớn.</li><li>Trao đổi với cha mẹ, giáo viên hoặc người lớn đáng tin cậy.</li><li>Khi phù hợp, nhờ người lớn hỗ trợ chặn hoặc báo cáo tài khoản.</li></ol></div>
+  <div class="card"><div class="emoji">📣</div><h3>Em có thể tìm ai?</h3><ul class="list-clean"><li>Cha mẹ hoặc người thân mà em tin tưởng.</li><li>Giáo viên chủ nhiệm, giáo viên bộ môn.</li><li>Tổng phụ trách Đội hoặc cán bộ nhà trường.</li><li>Người lớn có trách nhiệm và có thể hỗ trợ em an toàn.</li></ul><div class="callout"><strong>Điều quan trọng:</strong> Em có quyền được tôn trọng và bảo vệ. Hãy tìm trợ giúp ngay nếu sự việc nghiêm trọng hoặc em cảm thấy không an toàn.</div></div>
+ </div>
+ <div class="callout warning"><strong>Thông báo về quyền riêng tư:</strong> Website này không yêu cầu em nhập họ tên đầy đủ, địa chỉ, số điện thoại, mật khẩu, mã OTP hoặc kể công khai trải nghiệm riêng tư. Không nhập thông tin nhạy cảm vào biểu mẫu hay phần trò chuyện trên mạng.</div>
+</section>
+</main>
+<footer class="footer"><p><strong>AN TOÀN SỐ – BẠN BÈ VĂN MINH</strong></p><p>Bảo vệ mình – Tôn trọng bạn – Kết nối an toàn</p><p class="small-note" style="color:#d7e6f5">Sản phẩm giáo dục dành cho học sinh trung học cơ sở</p></footer>
+<script>
+const advice={
+ xucpham:"Em không đáng bị xúc phạm. Hãy bình tĩnh, không đáp trả bằng lời công kích và không chuyển tiếp nội dung. Trao đổi với người lớn đáng tin cậy; nhờ giáo viên hỗ trợ nếu sự việc liên quan đến trường lớp.",
+ hinhanh:"Em có quyền được tôn trọng quyền riêng tư. Hãy báo cho cha mẹ hoặc giáo viên đáng tin cậy, nhờ hỗ trợ đề nghị gỡ nội dung và sử dụng chức năng báo cáo của nền tảng khi phù hợp. Không đăng thông tin riêng tư để phản ứng.",
+ chungkien:"Đừng chia sẻ hoặc bình luận hùa theo. Nếu an toàn, hãy động viên bạn; đồng thời báo giáo viên hoặc người lớn có trách nhiệm để bạn được hỗ trợ.",
+ taikhoan:"Không cung cấp mật khẩu, mã xác thực, địa chỉ hoặc hình ảnh riêng tư. Dừng trao đổi với tài khoản đáng ngờ và báo người lớn đáng tin cậy.",
+ "lo-lang":"Em có thể tạm dừng tương tác với nội dung khiến mình không an toàn. Hãy chọn một người lớn em tin tưởng để trao đổi; em không cần tự giải quyết một mình."
+};
+document.querySelectorAll("#adviceTabs .tab").forEach(btn=>btn.addEventListener("click",()=>{
+ document.querySelectorAll("#adviceTabs .tab").forEach(x=>x.classList.remove("active"));btn.classList.add("active");
+ document.getElementById("adviceText").textContent=advice[btn.dataset.key];
+}));
+document.querySelectorAll(".choice-list[data-question]").forEach(list=>{
+ list.querySelectorAll(".choice").forEach(btn=>btn.addEventListener("click",()=>{
+  if(list.dataset.done==="1")return;list.dataset.done="1";
+  const correct=btn.dataset.correct==="true";btn.classList.add(correct?"correct":"wrong");
+  const fb=document.getElementById("feedback"+list.dataset.question);fb.classList.add("show");
+  fb.innerHTML=correct?"<strong>Chính xác!</strong> Đây là cách ứng xử an toàn và tôn trọng.":"<strong>Em hãy thử suy nghĩ lại.</strong> Hãy chọn cách không làm tổn thương người khác và tìm người lớn hỗ trợ khi cần.";
+  list.querySelectorAll("button").forEach(b=>b.disabled=true);
+ }));
+});
+const questions=[
+ {q:"Có nên chia sẻ mật khẩu cho bạn thân không?",a:["Có, vì là bạn thân.","Không, mật khẩu cần được giữ bí mật."],c:1,e:"Mật khẩu là thông tin bảo mật; không chia sẻ cho người khác."},
+ {q:"Thấy một bạn bị chế giễu trong nhóm, em nên làm gì?",a:["Chia sẻ lại nội dung cho nhóm khác.","Không hùa theo, động viên bạn và báo người lớn khi cần."],c:1,e:"Không phát tán nội dung gây tổn thương. Sự hỗ trợ phù hợp có thể giúp bảo vệ bạn."},
+ {q:"Một đường dẫn lạ yêu cầu nhập thông tin tài khoản để nhận quà. Em nên làm gì?",a:["Không nhập; hỏi người lớn và kiểm tra nguồn gửi.","Nhập thử vì có thể nhận được quà."],c:0,e:"Cần thận trọng với đường dẫn lạ và yêu cầu cung cấp dữ liệu."},
+ {q:"Nếu bị đe dọa qua mạng, em có cần tự giải quyết một mình không?",a:["Có, không nên nói với ai.","Không, hãy tìm người lớn đáng tin cậy hoặc nhà trường hỗ trợ."],c:1,e:"Em không cần tự xử lý tình huống nguy hiểm. Hãy tìm người lớn đáng tin cậy."},
+ {q:"Góp ý lịch sự có giống với việc bêu xấu bạn trên mạng không?",a:["Không. Góp ý cần tôn trọng; bêu xấu nhằm làm người khác tổn thương.","Có, cả hai đều giống nhau."],c:0,e:"Góp ý có trách nhiệm tập trung vào vấn đề và dùng lời lẽ tôn trọng."}
+];
+let qi=0,score=0,answered=false;
+const qEl=document.getElementById("gameQuestion"),choicesEl=document.getElementById("gameChoices"),feedbackEl=document.getElementById("gameFeedback"),nextBtn=document.getElementById("nextQuestion"),restartBtn=document.getElementById("restartGame");
+function renderQuestion(){
+ answered=false;const q=questions[qi];document.getElementById("gameCount").textContent=`Câu hỏi ${qi+1}/${questions.length}`;
+ document.getElementById("gameScore").textContent=`Điểm: ${score}`;document.getElementById("gameProgress").style.width=(qi/questions.length*100)+"%";
+ qEl.textContent=q.q;choicesEl.innerHTML="";feedbackEl.classList.remove("show");feedbackEl.textContent="";nextBtn.style.display="none";restartBtn.style.display="none";
+ q.a.forEach((a,i)=>{const b=document.createElement("button");b.className="choice";b.textContent=String.fromCharCode(65+i)+". "+a;b.addEventListener("click",()=>choose(i,b));choicesEl.appendChild(b)});
+}
+function choose(i,btn){
+ if(answered)return;answered=true;const q=questions[qi],ok=i===q.c;if(ok)score++;
+ btn.classList.add(ok?"correct":"wrong");[...choicesEl.children].forEach((b,j)=>{b.disabled=true;if(j===q.c)b.classList.add("correct")});
+ feedbackEl.innerHTML=(ok?"<strong>Chính xác!</strong> ":"<strong>Chưa đúng.</strong> ")+q.e;feedbackEl.classList.add("show");
+ document.getElementById("gameScore").textContent=`Điểm: ${score}`;document.getElementById("gameProgress").style.width=((qi+1)/questions.length*100)+"%";
+ if(qi<questions.length-1)nextBtn.style.display="inline-block";else{qEl.textContent="Em đã hoàn thành Hành trình an toàn số!";nextBtn.style.display="none";restartBtn.style.display="inline-block";feedbackEl.innerHTML+=`<br><strong>Kết quả: ${score}/${questions.length} điểm.</strong> Hãy tiếp tục thực hành các nguyên tắc an toàn số mỗi ngày.`}
+}
+nextBtn.addEventListener("click",()=>{qi++;renderQuestion()});
+restartBtn.addEventListener("click",()=>{qi=0;score=0;renderQuestion()});
+renderQuestion();
+</script>
+</body>
+</html>
